@@ -1,0 +1,41 @@
+import { PrismaService } from '../prisma/prisma.service';
+import { CreateFilmeDto } from './dto/create-filme.dto';
+export declare class FilmeService {
+    private readonly prisma;
+    constructor(prisma: PrismaService);
+    create(createFilmeDto: CreateFilmeDto): Promise<{
+        titulo: string;
+        genero: string;
+        duracao: number;
+        classificacaoEtaria: number;
+        id: number;
+    }>;
+    findAll(): Promise<{
+        titulo: string;
+        genero: string;
+        duracao: number;
+        classificacaoEtaria: number;
+        id: number;
+    }[]>;
+    findOne(id: number): Promise<{
+        titulo: string;
+        genero: string;
+        duracao: number;
+        classificacaoEtaria: number;
+        id: number;
+    }>;
+    update(id: number, updateFilmeDto: any): Promise<{
+        titulo: string;
+        genero: string;
+        duracao: number;
+        classificacaoEtaria: number;
+        id: number;
+    }>;
+    remove(id: number): Promise<{
+        titulo: string;
+        genero: string;
+        duracao: number;
+        classificacaoEtaria: number;
+        id: number;
+    }>;
+}
